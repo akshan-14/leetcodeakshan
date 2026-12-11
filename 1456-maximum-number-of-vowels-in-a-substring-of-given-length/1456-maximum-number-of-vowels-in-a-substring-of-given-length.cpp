@@ -1,29 +1,27 @@
 class Solution {
 public:
-    int fun(string s){
-        int cnt=0;
-        for(auto x:s){
-            if(x=='a'||x=='e'||x=='i'||x=='o'||x=='u'){
-                cnt++;
+    bool check(char s){
+        string check="aeiou";
+        for(auto x:check){
+            if(s==x){
+                return true;
             }
-        }
-        return cnt;
-    }
-    bool check(char x){
-        if(x=='a'||x=='e'||x=='i'||x=='o'||x=='u'){
-            return true;
         }
         return false;
     }
     int maxVowels(string s, int k) {
+        int cnt=0;
+        for(int i=0;i<k;i++){
+            if(check(s[i])){
+                cnt++;
+            }
+        }
+        int ans=cnt;
         int n=s.size();
         int l=0;
         int r=k-1;
-        int ans=INT_MIN;
-        string sub=s.substr(l,r-l+1);
-        int cnt=fun(sub);
         while(r<n-1){
-            ans=max(cnt,ans);
+            ans=max(ans,cnt);
             if(check(s[l])){
                 cnt--;
             }
