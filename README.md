@@ -121,6 +121,7 @@
 | [0268-missing-number](https://github.com/akshan-14/leetcodeakshan/tree/master/0268-missing-number) |
 | [0836-rectangle-overlap](https://github.com/akshan-14/leetcodeakshan/tree/master/0836-rectangle-overlap) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/akshan-14/leetcodeakshan/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/akshan-14/leetcodeakshan/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3524-find-x-value-of-array-i](https://github.com/akshan-14/leetcodeakshan/tree/master/3524-find-x-value-of-array-i) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/akshan-14/leetcodeakshan/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/akshan-14/leetcodeakshan/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -162,6 +163,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/akshan-14/leetcodeakshan/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshan-14/leetcodeakshan/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/akshan-14/leetcodeakshan/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akshan-14/leetcodeakshan/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3498-reverse-degree-of-a-string](https://github.com/akshan-14/leetcodeakshan/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/akshan-14/leetcodeakshan/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -244,6 +246,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/akshan-14/leetcodeakshan/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/akshan-14/leetcodeakshan/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshan-14/leetcodeakshan/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/akshan-14/leetcodeakshan/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akshan-14/leetcodeakshan/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Greedy
 |  |
