@@ -163,6 +163,7 @@
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/akshan-14/leetcodeakshan/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshan-14/leetcodeakshan/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/akshan-14/leetcodeakshan/tree/master/1844-replace-all-digits-with-characters) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/akshan-14/leetcodeakshan/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akshan-14/leetcodeakshan/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3498-reverse-degree-of-a-string](https://github.com/akshan-14/leetcodeakshan/tree/master/3498-reverse-degree-of-a-string) |
