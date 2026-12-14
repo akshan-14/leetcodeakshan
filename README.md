@@ -80,6 +80,7 @@
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/akshan-14/leetcodeakshan/tree/master/0142-linked-list-cycle-ii) |
 | [0268-missing-number](https://github.com/akshan-14/leetcodeakshan/tree/master/0268-missing-number) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [1096-brace-expansion-ii](https://github.com/akshan-14/leetcodeakshan/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/akshan-14/leetcodeakshan/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -159,6 +160,7 @@
 | [0032-longest-valid-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/akshan-14/leetcodeakshan/tree/master/0115-distinct-subsequences) |
 | [0301-remove-invalid-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/0301-remove-invalid-parentheses) |
+| [0438-find-all-anagrams-in-a-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/0856-score-of-parentheses) |
@@ -249,6 +251,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0438-find-all-anagrams-in-a-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/akshan-14/leetcodeakshan/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/akshan-14/leetcodeakshan/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
