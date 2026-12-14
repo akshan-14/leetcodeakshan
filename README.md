@@ -80,6 +80,7 @@
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/akshan-14/leetcodeakshan/tree/master/0142-linked-list-cycle-ii) |
 | [0268-missing-number](https://github.com/akshan-14/leetcodeakshan/tree/master/0268-missing-number) |
+| [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [1096-brace-expansion-ii](https://github.com/akshan-14/leetcodeakshan/tree/master/1096-brace-expansion-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/akshan-14/leetcodeakshan/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/akshan-14/leetcodeakshan/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -140,6 +141,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/akshan-14/leetcodeakshan/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/akshan-14/leetcodeakshan/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/akshan-14/leetcodeakshan/tree/master/0234-palindrome-linked-list) |
+| [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/akshan-14/leetcodeakshan/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/akshan-14/leetcodeakshan/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Prefix Sum
@@ -157,6 +159,7 @@
 | [0032-longest-valid-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/akshan-14/leetcodeakshan/tree/master/0115-distinct-subsequences) |
 | [0301-remove-invalid-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/0301-remove-invalid-parentheses) |
+| [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/akshan-14/leetcodeakshan/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/akshan-14/leetcodeakshan/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -246,6 +249,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/akshan-14/leetcodeakshan/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/akshan-14/leetcodeakshan/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/akshan-14/leetcodeakshan/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/akshan-14/leetcodeakshan/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
