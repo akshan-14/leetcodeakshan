@@ -36,6 +36,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/akshan-14/leetcodeakshan/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshan-14/leetcodeakshan/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshan-14/leetcodeakshan/tree/master/1992-find-all-groups-of-farmland) |
+| [2090-k-radius-subarray-averages](https://github.com/akshan-14/leetcodeakshan/tree/master/2090-k-radius-subarray-averages) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/akshan-14/leetcodeakshan/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshan-14/leetcodeakshan/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/akshan-14/leetcodeakshan/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -268,6 +269,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/akshan-14/leetcodeakshan/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshan-14/leetcodeakshan/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/akshan-14/leetcodeakshan/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2090-k-radius-subarray-averages](https://github.com/akshan-14/leetcodeakshan/tree/master/2090-k-radius-subarray-averages) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/akshan-14/leetcodeakshan/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/akshan-14/leetcodeakshan/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/akshan-14/leetcodeakshan/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
